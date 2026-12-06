@@ -17,14 +17,17 @@
 
 ## 🛠️ Skills & Technologies
 
-### Programming Languages
-C | C++ | Java | Python
+### Core Languages
+C | C++ | Java | Python | HTML5 | JavaScript | CSS | Rust (learning) | FastAPI (learning)
 
-### Web Development
-HTML | CSS | JavaScript
+### Database
+MongoDB (learning)
 
 ### Tools
-Git | GitHub | VS Code | Blender
+Git | GitHub | VS Code | Blender | DaVinci Resolve | Godot 
+
+### Web and AI architectures
+Next.js 14 | Three.js | Tailwind CSS | Gemini API
 
 ---
 
